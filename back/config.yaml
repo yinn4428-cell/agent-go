@@ -1,0 +1,38 @@
+# 系统配置
+system:
+  host: "0.0.0.0"
+  port: 8080
+  env: debug
+
+#logger 日志
+logger:
+  level: debug
+  prefix: "[voice-agent]"
+  director: logger
+  show_line: true
+  log_in_console: true
+
+# mysql 配置
+mysql:
+  host: 127.0.0.1
+  port: 3306
+  db: voice-agent
+  user: root
+  password: 123456
+  log_level: dev
+  charset: utf8mb4
+  maxIdle: 50
+  maxOpen: 150
+
+#llm 配置
+llm:
+  openai_model: "qwen-turbo"
+  openai_key: "sk-340bf42271ca4bcf958c4a31526accba"
+  openai_endpoint: "https://dashscope.aliyuncs.com/compatible-mode/v1"
+
+
+# knowledge 配置
+knowledge:
+  access_key_id: "your-access-key-id"
+  access_key_secret: "your-access-key-secret"
+  workspace_id: "llm-3n7bnqwn6chm64xr"

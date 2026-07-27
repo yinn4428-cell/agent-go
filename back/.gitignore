@@ -1,0 +1,32 @@
+# Go 编译生成的二进制文件
+*.exe
+*.dll
+*.so
+*.dylib
+
+# 测试生成的二进制文件
+*.test
+
+# Go 覆盖率工具生成的输出文件
+*.out
+
+# IDE 配置文件
+idea/
+vscode/
+*.sublime*
+
+# 临时文件和日志
+tmp/
+*.log
+
+# 系统生成文件
+DS_Store
+Thumbs.db
+
+# 压缩包文件
+*.zip
+*.tar
+*.gz
+
+# 前端工具链相关目录
+front/
